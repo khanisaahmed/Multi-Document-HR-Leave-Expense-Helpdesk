@@ -62,7 +62,7 @@ The system uses Retrieval-Augmented Generation (RAG) to retrieve relevant inform
 Multi-Document-HR-Leave-Expense-Helpdesk/
 │
 ├── documents/
-│
+│   └── HR_Leave_and_Expense_Policy_Clean.pdf
 ├── src/
 │   ├── document_loader.py
 │   ├── document_upload.py
