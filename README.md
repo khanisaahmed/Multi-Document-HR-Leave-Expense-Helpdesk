@@ -10,6 +10,10 @@ The Multi-Document HR Leave & Expense Helpdesk is an AI-powered application that
 
 The system uses Retrieval-Augmented Generation (RAG) to retrieve relevant information from uploaded documents and generate context-based answers. It is designed to assist employees with queries about annual leave, sick leave, casual leave, leave eligibility, expense claims, reimbursement guidelines, and related HR policies.
 
+## Live Demo
+[Click Here](https://multi-document-hr-leave-expense-appdesk-9n3oix9nn5bmakij7zgsfl.streamlit.app/)
+
+
 ## Project Objectives
 
 - Simplify access to HR leave and expense policies.
@@ -116,10 +120,6 @@ This project focuses on document-based HR information retrieval and question ans
 
 It provides policy information and does not independently approve or reject leave requests or expense claims.
 
-## Live Demo
-
-To be added after deployment.
 
 ## Author
-
 **Isa Ahmed Khan**
