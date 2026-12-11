@@ -1,50 +1,71 @@
-# Multi-Document HR Leave & Expense Helpdesk
+Multi-Document HR Leave & Expense Helpdesk
 
-**A Retrieval-Augmented Generation (RAG) based application for answering employee queries related to HR leave policies and expense guidelines.**
+An AI-powered Retrieval-Augmented Generation (RAG) application for answering employee questions about HR leave policies and expense reimbursement guidelines.
 
-**Project Author:** Isa Ahmed Khan
+Project Author: Isa Ahmed Khan
 
-## Project Overview
+1. Project Overview
 
-The Multi-Document HR Leave & Expense Helpdesk is an AI-powered application that helps users find information from HR policy documents through natural language questions.
+The Multi-Document HR Leave & Expense Helpdesk is an AI-powered document question-answering application designed to help employees find information from HR policy documents.
 
-The system uses Retrieval-Augmented Generation (RAG) to retrieve relevant information from uploaded documents and generate context-based answers. It is designed to assist employees with queries about annual leave, sick leave, casual leave, leave eligibility, expense claims, reimbursement guidelines, and related HR policies.
+The application uses Retrieval-Augmented Generation (RAG) to retrieve relevant information from uploaded documents and generate context-based responses.
 
-## Live Demo
-[Click Here](https://multi-document-hr-leave-expense-appdesk-9n3oix9nn5bmakij7zgsfl.streamlit.app/)
+It focuses on employee queries related to annual leave, sick leave, casual leave, leave approval procedures, and expense reimbursement policies.
 
+2. Selected Project Topic
 
-## Project Objectives
+Track: RAG
+
+Topic: Multi-Document HR Leave & Expense Helpdesk
+
+Orchestration Pattern: Conversational History-Aware RAG
+
+The application supports context-aware follow-up questions using conversation history and document retrieval.
+
+3. Live Demo
+
+"Click Here to Open the HR Helpdesk Application" (https://multi-document-hr-leave-expense-appdesk-9n3oix9nn5bmakij7zgsfl.streamlit.app/)
+
+4. Project Objectives
 
 - Simplify access to HR leave and expense policies.
-- Allow users to ask questions in natural language.
-- Retrieve relevant information from multiple documents.
-- Generate answers based on the provided policy documents.
-- Display source references to support generated answers.
-- Support follow-up questions using conversation history.
+- Allow employees to ask questions in natural language.
+- Retrieve information from uploaded HR documents.
+- Generate answers grounded in document content.
+- Provide relevant source references.
+- Support follow-up questions through conversation history.
 
-## Key Features
+5. Key Features
 
-- **Multi-Document Support:** Upload PDF, TXT, and DOCX files.
-- **Document-Based Question Answering:** Ask questions about uploaded HR documents.
-- **Hybrid Retrieval:** Combines semantic search and keyword-based retrieval.
-- **Context-Aware Conversations:** Supports follow-up questions using chat history.
-- **Source Citations:** Displays relevant source documents for answers.
-- **Interactive Interface:** Streamlit-based chat interface.
-- **Response Streaming:** Displays generated responses in real time.
+- Multi-Document Upload: Supports PDF, TXT, and DOCX files.
+- Document-Based Question Answering: Answers questions using uploaded documents.
+- Hybrid Retrieval: Combines semantic search and keyword-based retrieval.
+- Context-Aware Conversations: Supports follow-up questions using chat history.
+- Source Citations: Displays relevant document references.
+- Interactive Interface: Built using Streamlit.
+- Response Streaming: Displays generated responses in real time.
 
-## How It Works
+6. Sample Documents
 
-1. Upload HR policy documents.
-2. Process and split documents into smaller text chunks.
-3. Generate embeddings for document content.
-4. Store document representations in a FAISS vector store.
-5. Retrieve relevant information when a user asks a question.
-6. Pass the retrieved context to the language model.
-7. Generate an answer based on the available document information.
-8. Display the answer along with relevant source references.
+The repository includes a sample HR policy document:
 
-## Technology Stack
+File: "HR_Leave_and_Expense_Policy_Clean.pdf"
+
+Location: "documents/HR_Leave_and_Expense_Policy_Clean.pdf"
+
+The fictional sample policy covers:
+
+- Annual leave entitlement and carry-forward rules.
+- Sick leave entitlement and medical certificates.
+- Casual leave.
+- Leave application and approval procedures.
+- Business expense reimbursement.
+- Expense claim deadlines and documentation.
+- Non-reimbursable expenses.
+
+This document is provided as sample input for testing the HR Helpdesk application.
+
+7. Technology Stack
 
 - Python
 - Streamlit
@@ -56,12 +77,12 @@ The system uses Retrieval-Augmented Generation (RAG) to retrieve relevant inform
 - PyPDF
 - Python-docx
 
-## Project Structure
+8. Project Structure
 
-```text
 Multi-Document-HR-Leave-Expense-Helpdesk/
 │
 ├── documents/
+│   └── HR_Leave_and_Expense_Policy_Clean.pdf
 │
 ├── src/
 │   ├── document_loader.py
@@ -80,46 +101,74 @@ Multi-Document-HR-Leave-Expense-Helpdesk/
 ├── requirements.txt
 ├── pyproject.toml
 ├── runtime.txt
+├── .env.example
 └── README.md
-```
 
-## Application Workflow
+9. How the Application Works
 
-The application follows a RAG pipeline:
+1. The user uploads HR policy documents.
+2. The application extracts text from the documents.
+3. The extracted text is divided into smaller chunks.
+4. Embeddings are generated for the document chunks.
+5. Document representations are stored in a FAISS vector store.
+6. Relevant information is retrieved using semantic and keyword-based retrieval.
+7. The retrieved context is passed to the language model.
+8. The application generates an answer and displays relevant source references.
 
-**Document Ingestion → Text Splitting → Embedding Generation → Vector Storage → Relevant Document Retrieval → LLM Response Generation**
+Workflow:
 
-## Running the Application
+Document Upload → Text Extraction → Text Splitting → Embedding Generation → Vector Storage → Information Retrieval → Answer Generation
 
-Install the required dependencies:
+10. Running the Application Locally
 
-```bash
+Step 1: Clone the repository
+
+git clone https://github.com/khanisaahmed/Multi-Document-HR-Leave-Expense-Helpdesk.git
+
+Step 2: Open the project directory
+
+cd Multi-Document-HR-Leave-Expense-Helpdesk
+
+Step 3: Install dependencies
+
 pip install -r requirements.txt
-```
 
-Configure the required Groq API key using the application's environment configuration.
+Step 4: Configure the API key
 
-Start the Streamlit application:
+Configure your Groq API key using the application's environment configuration.
 
-```bash
+Do not upload private API keys to GitHub.
+
+Step 5: Start the application
+
 streamlit run app.py
-```
 
-## Expected Use Cases
+11. Testing the Application
 
-- Checking annual and sick leave policies.
-- Understanding casual leave eligibility.
-- Finding leave application requirements.
-- Checking expense claim submission guidelines.
-- Understanding reimbursement requirements.
-- Finding relevant information across multiple HR documents.
+Upload the sample HR policy PDF through the Streamlit interface and create document embeddings.
 
-## Project Scope and Limitations
+Example test questions:
 
-This project focuses on document-based HR information retrieval and question answering. The responses depend on the content and accuracy of the uploaded documents.
+- How many annual leave days are employees entitled to?
+- How many annual leave days can be carried forward?
+- When do carried-forward leaves expire?
+- How many sick leave days are provided?
+- When can a medical certificate be requested?
+- What is the deadline for expense reimbursement claims?
+- Are traffic fines reimbursable?
 
-It provides policy information and does not independently approve or reject leave requests or expense claims.
+The application should retrieve answers from the uploaded policy document.
 
+12. Project Scope and Limitations
 
-## Author
-**Isa Ahmed Khan**
+The application focuses on document-based HR information retrieval and question answering.
+
+The accuracy of responses depends on the content and quality of the uploaded documents.
+
+The application provides policy information and does not independently approve or reject leave requests or expense claims.
+
+Implementation note: The current application uses Groq and HuggingFace embeddings. Ollama-based local inference, Langfuse observability, and automated Langfuse Dataset evaluation are not included in the current implementation.
+
+13. Author
+
+Isa Ahmed Khan
