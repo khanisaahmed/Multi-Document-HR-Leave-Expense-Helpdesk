@@ -624,7 +624,7 @@ def main() -> None:
     # Configure Streamlit Page
     # ========================================================================
     # Set the browser tab title and layout (wide for more space)
-    st.set_page_config(page_title="Threaded RAG Document Q&A", layout="wide")
+    st.set_page_config(page_title="HR Leave & Expense Helpdesk", layout="wide")
 
     logger.info("="*80)
     logger.info("RAG Document Q&A Application Started")
@@ -784,7 +784,7 @@ def main() -> None:
     render_chat_history()
 
     # Chat input widget (rendered at bottom, returns user input when submitted)
-    user_prompt = st.chat_input("Ask a question about the research papers")
+    user_prompt = st.chat_input("Ask about HR policies, leaves, or expense claims")
 
     # If user submitted a question, process it
     if user_prompt:
