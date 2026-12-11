@@ -62,12 +62,12 @@ RETRIEVAL_K: int = 4
 
 # Chat Configuration
 # Application title displayed in the Streamlit UI
-APP_TITLE: str = "RAG Document Q&A With Groq and Hugging Face Embeddings"
+APP_TITLE: str = "Multi-Document HR Leave & Expense Helpdesk"
 
 # Application subtitle/description shown under the title
 APP_CAPTION: str = (
-    "Chat-style application for querying documents."
-    "Successive turns stay visible and previous turns are reused as context."
+    "AI-powered question-answering system for HR leave and expense policies."
+    " Upload multiple HR documents and ask questions with answers based on their content."
 )
 
 
